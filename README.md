@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Suleman 👋
+# Hi, I'm Muhammad Suleman 
 
 Aspiring DevOps Engineer from Lahore, Pakistan. I build and document hands-on projects with AWS, Docker, Kubernetes, Terraform and CI/CD.
 
